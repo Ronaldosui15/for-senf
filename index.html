@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#060606;
+    overflow:hidden;
+    font-family:Poppins,sans-serif;
+}
+
+/* ---------- Pages ---------- */
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.8s ease;
+}
+
+#letterPage{
+    opacity:0;
+    pointer-events:none;
+}
+
+/* ---------- Envelope ---------- */
+
+.envelope{
+    position:relative;
+    width:340px;
+    height:230px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.envelope:hover{
+    transform:translateY(-8px);
+}
+
+.back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#111;
+    border-radius:6px;
+    box-shadow:
+    0 0 50px rgba(120,0,0,.12),
+    inset 0 0 20px rgba(255,255,255,.02);
+}
+
+.flap{
+    position:absolute;
+    width:0;
+    height:0;
+    border-left:170px solid transparent;
+    border-right:170px solid transparent;
+    border-top:120px solid #1b1b1b;
+    transform-origin:top;
+    transition:.8s;
+    z-index:4;
+}
+
+.left{
+    position:absolute;
+    width:0;
+    height:0;
+    border-top:115px solid transparent;
+    border-bottom:115px solid transparent;
+    border-left:170px solid #171717;
+}
+
+.right{
+    position:absolute;
+    right:0;
+    width:0;
+    height:0;
+    border-top:115px solid transparent;
+    border-bottom:115px solid transparent;
+    border-right:170px solid #141414;
+}
+
+.bottom{
+    position:absolute;
+    bottom:0;
+    width:0;
+    height:0;
+    border-left:170px solid transparent;
+    border-right:170px solid transparent;
+    border-bottom:115px solid #1d1d1d;
+}
+
+.seal{
+    position:absolute;
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#5d1414;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-15%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#180202;
+    font-size:36px;
+    font-family:"Cormorant Garamond",serif;
+    z-index:5;
+    box-shadow:0 0 20px rgba(120,0,0,.4);
+}
+
+.tap{
+    position:absolute;
+    bottom:-90px;
+    width:100%;
+    text-align:center;
+    color:#7f2525;
+    letter-spacing:8px;
+    font-size:18px;
+}
+
+/* ---------- Letter ---------- */
+
+.card{
+    width:90%;
+    max-width:720px;
+    background:#0d0d0d;
+    border:1px solid rgba(120,20,20,.4);
+    border-radius:18px;
+    padding:45px;
+    box-shadow:0 0 40px rgba(120,0,0,.15);
+}
+
+h1{
+    color:#922b2b;
+    font-family:"Cormorant Garamond",serif;
+    font-size:42px;
+    margin-bottom:30px;
+}
+
+.note{
+    color:#a53c3c;
+    line-height:1.9;
+    font-size:17px;
+    margin-bottom:40px;
+}
+
+.section{
+    color:#8e2b2b;
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.song{
+    color:#b65353;
+    margin:12px 0;
+}
+
+.playlist{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    border:1px solid #6d1a1a;
+    border-radius:12px;
+    text-decoration:none;
+    color:#c55;
+    transition:.3s;
+}
+
+.playlist:hover{
+    background:#611818;
+    color:white;
+}
+
+.date{
+    margin-top:35px;
+    color:#5a2424;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div class="page" id="coverPage">
+
+<div class="envelope" onclick="openLetter()">
+
+<div class="back"></div>
+<div class="flap" id="flap"></div>
+<div class="left"></div>
+<div class="right"></div>
+<div class="bottom"></div>
+
+<div class="seal">A</div>
+
+<div class="tap">TAP</div>
+
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="letterPage">
+
+<div class="card">
+
+<h1>Happy Girlfriend's Day, Seng.</h1>
+
+<div class="note">
+Happy gf day, untuk Neng Cantik.<br><br>
+
+Don't ever forget kalau kamu akan selalu jadi special.<br><br>
+
+Ini belum surat cinta yang kedua, cmn little note.
+Surat cinta 2 yang asli, kan kukasih pas kita ketemu.<br><br>
+
+— A ❤️
+</div>
+
+<div class="section">
+Nih, lagu dan playlist.
+</div>
+
+<div class="song">♪ Penjaga Hati</div>
+<div class="song">♪ Bergema Sampai Selamanya</div>
+<div class="song">♪ Nanti Kita Seperti Ini</div>
+
+<a class="playlist"
+href="https://open.spotify.com/playlist/0FjAStAEBGbNa4lcfIDfvk?si=0daa87e648704ca7&pt=70d2a2a1107926c0235be596e4b58259"
+target="_blank">
+Open Playlist
+</a>
+
+<div class="date">
+01 • 08 • 2026
+</div>
+
+</div>
+
+</div>
+
+<script>
+function openLetter(){
+
+document.getElementById("flap").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+document.getElementById("coverPage").style.opacity="0";
+document.getElementById("coverPage").style.pointerEvents="none";
+
+document.getElementById("letterPage").style.opacity="1";
+document.getElementById("letterPage").style.pointerEvents="auto";
+},600);
+
+}
+</script>
+
+</body>
+</html>
